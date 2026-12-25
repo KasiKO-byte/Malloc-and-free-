@@ -1,1 +1,1 @@
-# Malloc-and-free-
+test plan: test1. allocate large amount of memory and free it in reverse order test2. allocate memory into an array and free in order of allocation test3. randomly alternate between allocating and freeing memory test4. allocate randomly into a 50 byte block of memory test5. allocates memory blocks ranging in different large sizes and frees every odd indexed block
